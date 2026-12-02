@@ -1,3 +1,4 @@
+//Problem 2667 Create Hello World Function
 const args = [1,2,[]];
 
 var createHelloWorld = function () {
